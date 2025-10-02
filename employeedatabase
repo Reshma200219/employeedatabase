@@ -1,0 +1,53 @@
+==== Employee Management System ====
+1. Insert Employee
+2. View Employees
+3. Update Employee Salary
+4. Delete Employee
+5. Exit
+Enter your choice: 1
+Enter Employee ID: 101
+Enter Employee Name: reshma
+Enter Salary: 30000
+Employee inserted successfully.
+
+==== Employee Management System ====
+1. Insert Employee
+2. View Employees
+3. Update Employee Salary
+4. Delete Employee
+5. Exit
+Enter your choice: 2
+
+--- Employee Records ---
+ID: 101, Name: reshma, Salary: 30000.0
+
+==== Employee Management System ====
+1. Insert Employee
+2. View Employees
+3. Update Employee Salary
+4. Delete Employee
+5. Exit
+Enter your choice: 3
+Enter Employee ID to update: 102
+Enter new Salary: 40000
+ Employee not found.
+
+==== Employee Management System ====
+1. Insert Employee
+2. View Employees
+3. Update Employee Salary
+4. Delete Employee
+5. Exit
+Enter your choice: 4
+Enter Employee ID to delete: 101
+Employee deleted successfully.
+
+==== Employee Management System ====
+1. Insert Employee
+2. View Employees
+3. Update Employee Salary
+4. Delete Employee
+5. Exit
+Enter your choice: 5
+Exiting program...
+Connection closed.
